@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sona Darshan - Computer Science and Engineering student portfolio">
+    <title>Sona Darshan | AI, Full Stack & Software Engineering Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header" id="home">
+        <nav class="navbar" aria-label="Primary navigation">
+            <a class="logo" href="#home" aria-label="Sona Darshan home">SD<span>.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#internship">Internship</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark and light theme">🌙</button>
+        </nav>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">B.Tech. Computer Science & Engineering</p>
+                <h1>Hi, I'm <span>Sona Darshan</span>.</h1>
+                <p class="hero-tagline">Building intelligent, scalable solutions across AI/ML, full-stack development, IoT and software engineering.</p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#projects">View My Projects</a>
+                    <a class="btn secondary" href="#contact">Let's Connect</a>
+                </div>
+                <div class="quick-links">
+                    <a href="https://github.com/sonadarshan99" target="_blank" rel="noopener">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/sonadarshan-here/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                </div>
+            </div>
+            <aside class="hero-card" aria-label="Technology and portfolio highlights">
+                <img src="images/profile.svg" alt="Abstract AI, software and hardware systems visualization">
+                <div class="stat-grid">
+                    <div><strong>9.27</strong><span>CGPA</span></div>
+                    <div><strong>2</strong><span>Internships</span></div>
+                    <div><strong>8+</strong><span>Projects</span></div>
+                    <div><strong>AI + IoT</strong><span>Focus</span></div>
+                </div>
+            </aside>
+        </section>
+    </header>
+
+    <main>
+        <section class="section about" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">01 · About Me</p>
+                <h2>Curious builder. Practical problem solver.</h2>
+            </div>
+            <article class="about-grid">
+                <div>
+                    <p>I am a Computer Science & Engineering undergraduate at Mar Baselios College of Engineering and Technology, passionate about Software Engineering, Artificial Intelligence, Full Stack Development and IoT.</p>
+                    <p>I enjoy turning real-world problems into working systems, from AI-powered developer tools and machine-learning applications to FPGA acceleration and cloud-connected IoT platforms.</p>
+                </div>
+                <aside class="quote-card">
+                    <span class="quote-mark">“</span>
+                    <p>Continuously grow, create meaningful impact, and build with engineering excellence.</p>
+                    <small>— Sona Darshan</small>
+                </aside>
+            </article>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">02 · Skills</p>
+                <h2>Tools I use to build.</h2>
+            </div>
+            <div class="skills-layout">
+                <article class="skill-panel">
+                    <h3>Technical Skills</h3>
+                    <ul class="skill-list">
+                        <li>Java</li><li>Python</li><li>C</li><li>JavaScript</li><li>React.js</li>
+                        <li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>MySQL</li><li>Git & GitHub</li>
+                        <li>Machine Learning</li><li>Artificial Intelligence</li><li>IoT</li><li>AWS</li><li>Verilog</li>
+                        <li>FPGA / Xilinx ISE</li>
+                    </ul>
+                </article>
+                <article class="skill-panel learning-path">
+                    <h3>My Learning Path</h3>
+                    <ol>
+                        <li><span>01</span> Programming & Data Structures</li>
+                        <li><span>02</span> Web & Full Stack Development</li>
+                        <li><span>03</span> AI / Machine Learning</li>
+                        <li><span>04</span> Cloud & IoT Systems</li>
+                        <li><span>05</span> Hardware & Computer Architecture</li>
+                    </ol>
+                </article>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="section-heading project-heading">
+                <div>
+                    <p class="eyebrow">03 · Projects</p>
+                    <h2>Things I've built.</h2>
+                </div>
+                <div class="filter-controls" id="filterControls" aria-label="Filter projects"></div>
+            </div>
+            <div class="project-grid" id="projectGrid">
+                <!-- Project cards are rendered dynamically by JavaScript. -->
+            </div>
+        </section>
+
+        <section class="section" id="internship">
+            <div class="section-heading">
+                <p class="eyebrow">04 · Internship</p>
+                <h2>Industry experience.</h2>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <caption>Internship History</caption>
+                    <thead>
+                        <tr>
+                            <th>Organisation</th>
+                            <th>Role</th>
+                            <th>Duration</th>
+                            <th>Work / Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ICT Academy of Kerala</td>
+                            <td>Full Stack Development Intern</td>
+                            <td>15 Dec 2024 – 31 Jan 2025</td>
+                            <td>MERN-based web applications, responsive interfaces, REST APIs, authentication, database integration and application optimisation.</td>
+                        </tr>
+                        <tr>
+                            <td>Intel Unnati Program</td>
+                            <td>AI & Solution Design Intern</td>
+                            <td>20 May 2024 – 20 Jul 2024</td>
+                            <td>AI-driven workflow automation, data processing and analysis, solution design, model development and technical presentations.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="section-heading">
+                <p class="eyebrow">05 · Education</p>
+                <h2>Academic journey.</h2>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <caption>Education History</caption>
+                    <thead>
+                        <tr>
+                            <th>Institution</th>
+                            <th>Degree / Qualification</th>
+                            <th>Duration / Year</th>
+                            <th>Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mar Baselios College of Engineering and Technology</td>
+                            <td>B.Tech. – Computer Science & Engineering</td>
+                            <td>2023 – 2027</td>
+                            <td>CGPA: 9.27 / 10</td>
+                        </tr>
+                        <tr>
+                            <td>Placid Vidya Vihar Senior Secondary School, Changanassery</td>
+                            <td>12th – CBSE</td>
+                            <td>2023</td>
+                            <td>89 / 100</td>
+                        </tr>
+                        <tr>
+                            <td>Jyothis Central School, Trivandrum</td>
+                            <td>10th – CBSE</td>
+                            <td>2021</td>
+                            <td>98 / 100</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">06 · Contact</p>
+                <h2>Let's build something useful.</h2>
+                <p>Have an opportunity, project idea, or just want to connect? Send me a message.</p>
+            </div>
+
+            <div class="contact-grid">
+                <article class="contact-info">
+                    <h3>Get in touch</h3>
+                    <p><strong>Email</strong><br><a href="mailto:sonadarshan99@gmail.com">sonadarshan99@gmail.com</a></p>
+                    <p><strong>Phone</strong><br><a href="tel:+919072027264">+91 90720 27264</a></p>
+                    <p><strong>Location</strong><br>Thiruvananthapuram, Kerala, India</p>
+                    <div class="contact-actions">
+                        <a class="btn primary" href="SONA_DARSHAN_RESUME.pdf" download>Download Resume ↓</a>
+                        <a class="btn secondary" href="https://github.com/sonadarshan99" target="_blank" rel="noopener">GitHub ↗</a>
+                    </div>
+                </article>
+
+                <form id="contactForm" class="contact-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name">
+                        <small class="error" id="nameError"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+                        <small class="error" id="emailError"></small>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your idea..."></textarea>
+                        <small class="error" id="messageError"></small>
+                    </div>
+                    <button class="btn primary submit-btn" type="submit">Send Message</button>
+                    <p class="form-success" id="formSuccess" role="status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Sona Darshan. Built with Vanilla HTML5, CSS3 & JavaScript.</p>
+        <a href="#home" class="back-top" aria-label="Back to top">↑</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
